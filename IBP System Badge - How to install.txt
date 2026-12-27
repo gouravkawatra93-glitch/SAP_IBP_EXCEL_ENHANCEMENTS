@@ -1,0 +1,57 @@
+IBP SYSTEM BADGE FOR EXCEL
+==========================
+
+Shows on the SAP IBP tab and in the Excel title bar whether you are logged on
+to production or test. It goes by the system address, not the planning area
+name, because planning areas often have the same name in both systems.
+
+  Red    PROD    your production system
+  Green  TEST    your test system
+  Orange ?       any other system, or the system can't be read
+  Grey   OFF     not logged on
+  Blue   SETUP   you have not entered your systems yet
+
+
+INSTALL (once)
+--------------
+You need Excel for Windows with the SAP IBP add-in.
+
+1. Save IBPSystemBadge.xlam in a folder where it can stay, for example
+   Documents\SAP. Excel loads it from there every time.
+2. In Excel, choose File > Options > Add-ins. At the bottom, next to
+   "Manage: Excel Add-ins", choose Go.
+3. Choose Browse, pick IBPSystemBadge.xlam and choose OK.
+4. Check that "IBP System Badge" is ticked and choose OK.
+
+If Excel blocks the macros, ask your IT team whether the add-in is allowed.
+It contains macros and is not digitally signed.
+
+
+SET UP (once)
+-------------
+Excel asks two questions right after you tick the add-in:
+
+  1. Which is your PRODUCTION system?
+  2. Which is your TEST system?
+
+The box lists the systems from your saved IBP connections. Type the number in
+front of the system, or paste the system URL, or type its digits (such as
+123456). Separate several systems with a comma, for example "2, 3".
+
+Check the summary and choose Yes. The answer is stored for your Windows user
+only, so everyone enters their own systems.
+
+To change it later, click the badge and choose Yes.
+
+
+GOOD TO KNOW
+------------
+- Test it once: log on to each system and check that the badge is right.
+- After you switch system, wait about 5 seconds for the badge to update.
+- The badge is only a label. It does not stop you saving to production.
+- It only reads which system you are connected to. It does not change your
+  workbooks or anything in SAP IBP.
+- Excel sessions that were already open don't show the badge until you tick it
+  there as well. Excel remembers the add-in when you close the session, so
+  close all Excel windows once after installing.
+- To remove it, untick "IBP System Badge" in the same Add-ins window.
